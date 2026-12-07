@@ -34,19 +34,17 @@ The analysis uses only real, official data:
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/nigeria-ghana-demographic-window.git
+git clone https://github.com/<ChukwuChiomaChristian>/nigeria-ghana-demographic-window.git
 cd nigeria-ghana-demographic-window
 
 python -m venv venv
-source venv/bin/activate        # Linux / Mac
-# venv\Scripts\activate         # Windows
+source venv/bin/activate        
+# venv\Scripts\activate
 
 pip install -r requirements.txt
 python src/demographic_window.py          # downloads the data again and rebuilds every table and figure
 jupyter notebook notebooks/analysis.ipynb # optional: step-by-step notebook
 ```
-
-Without internet, the script uses the saved copies in `data/raw/`.
 
 ---
 
