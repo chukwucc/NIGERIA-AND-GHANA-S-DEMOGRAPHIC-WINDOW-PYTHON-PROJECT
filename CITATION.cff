@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Nigeria and Ghana's Demographic Window: Changes in the Age-Dependency Ratio and Working-Age Share, 2000-2023 (Python analysis)"
+authors:
+  - family-names: "Chukwu"
+    given-names: "Chioma Christian"
+date-released: 2026-12-02
+version: "1.0.0"
+license: MIT
+keywords:
+  - demographic dividend
+  - age dependency ratio
+  - working-age population
+  - Nigeria
+  - Ghana
+references:
+  - type: data
+    title: "World Development Indicators"
+    authors:
+      - name: "World Bank"
+    url: "https://data.worldbank.org/"
+  - type: data
+    title: "World Population Prospects 2024"
+    authors:
+      - name: "United Nations, Department of Economic and Social Affairs, Population Division"
+    url: "https://population.un.org/wpp/"
