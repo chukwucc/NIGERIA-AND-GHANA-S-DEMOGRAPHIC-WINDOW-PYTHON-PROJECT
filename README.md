@@ -34,7 +34,7 @@ The analysis uses only real, official data:
 ## Quick start
 
 ```bash
-git clone https://github.com/<ChukwuChiomaChristian>/nigeria-ghana-demographic-window.git
+git clone https://github.com/ChukwuChiomaChristian/nigeria-ghana-demographic-window.git
 cd nigeria-ghana-demographic-window
 
 python -m venv venv
