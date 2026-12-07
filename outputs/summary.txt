@@ -1,0 +1,13 @@
+CHECKS
+Nigeria: 24 yearly observations (expected 24)
+Ghana: 24 yearly observations (expected 24)
+Largest difference between WDI working-age share and 100/(1+ADR/100): 0.000 points
+Largest difference between (youth + old-age ratio) and total ratio: 0.000000 points
+WDI vs UN WPP 2024, adr_total: mean absolute difference 0.32, largest 0.72 points
+WDI vs UN WPP 2024, adr_young: mean absolute difference 0.32, largest 0.71 points
+WDI vs UN WPP 2024, adr_old: mean absolute difference 0.01, largest 0.05 points
+WDI vs UN WPP 2024, was: mean absolute difference 0.10, largest 0.22 points
+WDI data retrieved on 2026-12-02 from the World Bank API v2 (WDI database last updated 2026-11-11).
+SP.POP.1564.TO.ZS could not be retrieved on that day; it was filled with the exact identity 100/(1+ADR/100). Run the script online to replace it.
+UN WPP 2024 files retrieved on 2026-12-02 from https://github.com/PPgp/wpp2024 (official UN Population Division R data package).
+Split year used for the sub-periods: 2012
