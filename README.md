@@ -110,7 +110,7 @@ official series.
 
 ### UN World Population Prospects 2024
 
-Taken from the official UN Population Division data package (https://github.com/PPgp/wpp2024): population by sex and
+Taken from the official UN Population Division data package: population by sex and
 single year of age (thousands, 1 July), total fertility rate, life expectancy at birth, and the medium-variant
 projection. Only the rows for Nigeria (UN code 566) and Ghana (UN code 288) are stored here.
 
