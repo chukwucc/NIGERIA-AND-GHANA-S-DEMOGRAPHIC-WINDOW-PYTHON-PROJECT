@@ -1,0 +1,193 @@
+iso3,year,indicator,wdi_code,value,note
+GHA,2000,adr_old,SP.POP.DPND.OL,5.75333916971895,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2001,adr_old,SP.POP.DPND.OL,5.80972503337885,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2002,adr_old,SP.POP.DPND.OL,5.85321892889687,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2003,adr_old,SP.POP.DPND.OL,5.89125974195296,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2004,adr_old,SP.POP.DPND.OL,5.91874723016405,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2005,adr_old,SP.POP.DPND.OL,5.93246483306994,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2006,adr_old,SP.POP.DPND.OL,5.94123680235771,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2007,adr_old,SP.POP.DPND.OL,5.94526592392493,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2008,adr_old,SP.POP.DPND.OL,5.93311867428963,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2009,adr_old,SP.POP.DPND.OL,5.90502941579182,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2010,adr_old,SP.POP.DPND.OL,5.8766553583841,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2011,adr_old,SP.POP.DPND.OL,5.84855838422834,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2012,adr_old,SP.POP.DPND.OL,5.8163960528297,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2013,adr_old,SP.POP.DPND.OL,5.79339530530208,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2014,adr_old,SP.POP.DPND.OL,5.78749175653019,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2015,adr_old,SP.POP.DPND.OL,5.78760034025104,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2016,adr_old,SP.POP.DPND.OL,5.78625641256034,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2017,adr_old,SP.POP.DPND.OL,5.78864414161553,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2018,adr_old,SP.POP.DPND.OL,5.79995537431681,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2019,adr_old,SP.POP.DPND.OL,5.82321219444882,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2020,adr_old,SP.POP.DPND.OL,5.84874371888525,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2021,adr_old,SP.POP.DPND.OL,5.88199702828208,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2022,adr_old,SP.POP.DPND.OL,5.94481810092698,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2023,adr_old,SP.POP.DPND.OL,6.03399332576016,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2000,adr_old,SP.POP.DPND.OL,5.70641492603394,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2001,adr_old,SP.POP.DPND.OL,5.69116576237841,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2002,adr_old,SP.POP.DPND.OL,5.68358007399579,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2003,adr_old,SP.POP.DPND.OL,5.68291492286295,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2004,adr_old,SP.POP.DPND.OL,5.68471937886517,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2005,adr_old,SP.POP.DPND.OL,5.68764901079681,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2006,adr_old,SP.POP.DPND.OL,5.69283260905037,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2007,adr_old,SP.POP.DPND.OL,5.70032738903982,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2008,adr_old,SP.POP.DPND.OL,5.71115234886325,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2009,adr_old,SP.POP.DPND.OL,5.72407664741991,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2010,adr_old,SP.POP.DPND.OL,5.73438737643302,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2011,adr_old,SP.POP.DPND.OL,5.7373793132556,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2012,adr_old,SP.POP.DPND.OL,5.72972745433616,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2013,adr_old,SP.POP.DPND.OL,5.70474828317801,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2014,adr_old,SP.POP.DPND.OL,5.667599995198,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2015,adr_old,SP.POP.DPND.OL,5.63524212141292,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2016,adr_old,SP.POP.DPND.OL,5.60624840955718,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2017,adr_old,SP.POP.DPND.OL,5.57498452450049,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2018,adr_old,SP.POP.DPND.OL,5.54899709603716,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2019,adr_old,SP.POP.DPND.OL,5.52969938893295,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2020,adr_old,SP.POP.DPND.OL,5.50129019490674,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2021,adr_old,SP.POP.DPND.OL,5.47531059277357,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2022,adr_old,SP.POP.DPND.OL,5.46504862743235,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2023,adr_old,SP.POP.DPND.OL,5.45815496679884,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2000,adr_total,SP.POP.DPND,83.1799875094507,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2001,adr_total,SP.POP.DPND,82.0317898789696,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2002,adr_total,SP.POP.DPND,80.8269838475642,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2003,adr_total,SP.POP.DPND,79.7165271538413,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2004,adr_total,SP.POP.DPND,78.6772717883956,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2005,adr_total,SP.POP.DPND,77.7192578163005,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2006,adr_total,SP.POP.DPND,76.842523684012,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2007,adr_total,SP.POP.DPND,75.9729700620989,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2008,adr_total,SP.POP.DPND,75.1307760332468,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2009,adr_total,SP.POP.DPND,74.3978797285801,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2010,adr_total,SP.POP.DPND,73.8764202924428,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2011,adr_total,SP.POP.DPND,73.5486144622864,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2012,adr_total,SP.POP.DPND,73.2901734874387,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2013,adr_total,SP.POP.DPND,73.0364754591143,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2014,adr_total,SP.POP.DPND,72.7330535019516,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2015,adr_total,SP.POP.DPND,72.3116450715179,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2016,adr_total,SP.POP.DPND,71.7313257725725,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2017,adr_total,SP.POP.DPND,71.0007408539075,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2018,adr_total,SP.POP.DPND,70.2220127738796,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2019,adr_total,SP.POP.DPND,69.4561926050096,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2020,adr_total,SP.POP.DPND,68.6146228058037,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2021,adr_total,SP.POP.DPND,67.736408434496,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2022,adr_total,SP.POP.DPND,66.9188069536881,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2023,adr_total,SP.POP.DPND,66.1425812587668,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2000,adr_total,SP.POP.DPND,87.8803537652729,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2001,adr_total,SP.POP.DPND,87.8660990232171,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2002,adr_total,SP.POP.DPND,87.9887566173429,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2003,adr_total,SP.POP.DPND,88.2016466613452,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2004,adr_total,SP.POP.DPND,88.4323064270027,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2005,adr_total,SP.POP.DPND,88.7013602682499,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2006,adr_total,SP.POP.DPND,89.0370331032741,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2007,adr_total,SP.POP.DPND,89.3717479065226,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2008,adr_total,SP.POP.DPND,89.7010850655611,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2009,adr_total,SP.POP.DPND,90.01512867819,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2010,adr_total,SP.POP.DPND,90.2349884259357,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2011,adr_total,SP.POP.DPND,90.3493899125583,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2012,adr_total,SP.POP.DPND,90.3779963318547,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2013,adr_total,SP.POP.DPND,90.2972750019224,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2014,adr_total,SP.POP.DPND,90.092940117399,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2015,adr_total,SP.POP.DPND,89.7206263682148,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2016,adr_total,SP.POP.DPND,89.0622854601106,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2017,adr_total,SP.POP.DPND,88.1255756898501,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2018,adr_total,SP.POP.DPND,87.0562828519935,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2019,adr_total,SP.POP.DPND,85.8794318634782,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2020,adr_total,SP.POP.DPND,84.5258373117038,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2021,adr_total,SP.POP.DPND,83.1000083234404,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2022,adr_total,SP.POP.DPND,81.687287853566,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2023,adr_total,SP.POP.DPND,80.2464063402127,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2000,adr_young,SP.POP.DPND.YG,77.4266483397318,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2001,adr_young,SP.POP.DPND.YG,76.2220648455908,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2002,adr_young,SP.POP.DPND.YG,74.9737649186673,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2003,adr_young,SP.POP.DPND.YG,73.8252674118884,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2004,adr_young,SP.POP.DPND.YG,72.7585245582316,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2005,adr_young,SP.POP.DPND.YG,71.7867929832306,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2006,adr_young,SP.POP.DPND.YG,70.9012868816543,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2007,adr_young,SP.POP.DPND.YG,70.027704138174,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2008,adr_young,SP.POP.DPND.YG,69.1976573589571,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2009,adr_young,SP.POP.DPND.YG,68.4928503127883,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2010,adr_young,SP.POP.DPND.YG,67.9997649340587,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2011,adr_young,SP.POP.DPND.YG,67.7000560780581,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2012,adr_young,SP.POP.DPND.YG,67.473777434609,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2013,adr_young,SP.POP.DPND.YG,67.2430801538122,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2014,adr_young,SP.POP.DPND.YG,66.9455617454214,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2015,adr_young,SP.POP.DPND.YG,66.5240447312669,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2016,adr_young,SP.POP.DPND.YG,65.9450693600122,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2017,adr_young,SP.POP.DPND.YG,65.212096712292,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2018,adr_young,SP.POP.DPND.YG,64.4220573995628,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2019,adr_young,SP.POP.DPND.YG,63.6329804105608,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2020,adr_young,SP.POP.DPND.YG,62.7658790869184,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2021,adr_young,SP.POP.DPND.YG,61.8544114062139,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2022,adr_young,SP.POP.DPND.YG,60.9739888527611,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2023,adr_young,SP.POP.DPND.YG,60.1085879330066,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2000,adr_young,SP.POP.DPND.YG,82.173938839239,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2001,adr_young,SP.POP.DPND.YG,82.1749332608387,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2002,adr_young,SP.POP.DPND.YG,82.3051765433472,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2003,adr_young,SP.POP.DPND.YG,82.5187317384822,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2004,adr_young,SP.POP.DPND.YG,82.7475870481375,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2005,adr_young,SP.POP.DPND.YG,83.0137112574531,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2006,adr_young,SP.POP.DPND.YG,83.3442004942238,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2007,adr_young,SP.POP.DPND.YG,83.6714205174828,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2008,adr_young,SP.POP.DPND.YG,83.9899327166978,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2009,adr_young,SP.POP.DPND.YG,84.2910520307701,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2010,adr_young,SP.POP.DPND.YG,84.5006010495027,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2011,adr_young,SP.POP.DPND.YG,84.6120105993026,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2012,adr_young,SP.POP.DPND.YG,84.6482688775186,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2013,adr_young,SP.POP.DPND.YG,84.5925267187444,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2014,adr_young,SP.POP.DPND.YG,84.425340122201,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2015,adr_young,SP.POP.DPND.YG,84.0853842468019,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2016,adr_young,SP.POP.DPND.YG,83.4560370505534,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2017,adr_young,SP.POP.DPND.YG,82.5505911653496,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2018,adr_young,SP.POP.DPND.YG,81.5072857559563,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2019,adr_young,SP.POP.DPND.YG,80.3497324745452,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2020,adr_young,SP.POP.DPND.YG,79.024547116797,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2021,adr_young,SP.POP.DPND.YG,77.6246977306668,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2022,adr_young,SP.POP.DPND.YG,76.2222392261337,"World Bank API v2, WDI last updated 2026-11-11"
+NGA,2023,adr_young,SP.POP.DPND.YG,74.7882513734139,"World Bank API v2, WDI last updated 2026-11-11"
+GHA,2000,was,SP.POP.1564.TO.ZS,54.591116289294845,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2001,was,SP.POP.1564.TO.ZS,54.93545938678546,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2002,was,SP.POP.1564.TO.ZS,55.30148093621871,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2003,was,SP.POP.1564.TO.ZS,55.64318517817663,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2004,was,SP.POP.1564.TO.ZS,55.96682722939058,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2005,was,SP.POP.1564.TO.ZS,56.2685221785953,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2006,was,SP.POP.1564.TO.ZS,56.54748525229331,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2007,was,SP.POP.1564.TO.ZS,56.82690924902337,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2008,was,SP.POP.1564.TO.ZS,57.10018665195432,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2009,was,SP.POP.1564.TO.ZS,57.34014665524178,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2010,was,SP.POP.1564.TO.ZS,57.51211109120487,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2011,was,SP.POP.1564.TO.ZS,57.620742355007884,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2012,was,SP.POP.1564.TO.ZS,57.706676603476716,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2013,was,SP.POP.1564.TO.ZS,57.791283447418785,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2014,was,SP.POP.1564.TO.ZS,57.89279930657288,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2015,was,SP.POP.1564.TO.ZS,58.03438296842621,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2016,was,SP.POP.1564.TO.ZS,58.230494378429334,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2017,was,SP.POP.1564.TO.ZS,58.47927880349585,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2018,was,SP.POP.1564.TO.ZS,58.746808576889826,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2019,was,SP.POP.1564.TO.ZS,59.012301918698796,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2020,was,SP.POP.1564.TO.ZS,59.30683729321132,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2021,was,SP.POP.1564.TO.ZS,59.61734899018763,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2022,was,SP.POP.1564.TO.ZS,59.909366610645115,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+GHA,2023,was,SP.POP.1564.TO.ZS,60.18926589580919,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2000,was,SP.POP.1564.TO.ZS,53.22536284178725,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2001,was,SP.POP.1564.TO.ZS,53.22940143002686,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2002,was,SP.POP.1564.TO.ZS,53.194670681052045,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2003,was,SP.POP.1564.TO.ZS,53.134497903699284,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2004,was,SP.POP.1564.TO.ZS,53.06945602703179,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2005,was,SP.POP.1564.TO.ZS,52.993788628679845,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2006,was,SP.POP.1564.TO.ZS,52.899687621191305,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2007,was,SP.POP.1564.TO.ZS,52.8061873566071,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2008,was,SP.POP.1564.TO.ZS,52.714511340533335,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2009,was,SP.POP.1564.TO.ZS,52.62738851144858,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2010,was,SP.POP.1564.TO.ZS,52.566565607847195,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2011,was,SP.POP.1564.TO.ZS,52.53497268677219,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2012,was,SP.POP.1564.TO.ZS,52.52707872063451,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2013,was,SP.POP.1564.TO.ZS,52.54935994169637,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2014,was,SP.POP.1564.TO.ZS,52.605846349812495,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2015,was,SP.POP.1564.TO.ZS,52.70908172415442,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2016,was,SP.POP.1564.TO.ZS,52.892622003714514,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2017,was,SP.POP.1564.TO.ZS,53.15598351436448,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2018,was,SP.POP.1564.TO.ZS,53.459845601189485,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2019,was,SP.POP.1564.TO.ZS,53.79831377655943,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2020,was,SP.POP.1564.TO.ZS,54.192952844364285,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2021,was,SP.POP.1564.TO.ZS,54.614962017562085,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2022,was,SP.POP.1564.TO.ZS,55.03962395024396,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series
+NGA,2023,was,SP.POP.1564.TO.ZS,55.47960818217442,Filled as 100/(1+SP.POP.DPND/100) because the API request for this series failed on 2026-12-02; re-run the script online to replace with the official series

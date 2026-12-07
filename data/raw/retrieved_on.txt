@@ -1,0 +1,3 @@
+WDI data retrieved on 2026-12-02 from the World Bank API v2 (WDI database last updated 2026-11-11).
+SP.POP.1564.TO.ZS could not be retrieved on that day; it was filled with the exact identity 100/(1+ADR/100). Run the script online to replace it.
+UN WPP 2024 files retrieved on 2026-12-02 from https://github.com/PPgp/wpp2024 (official UN Population Division R data package).
